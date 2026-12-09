@@ -24,3 +24,13 @@ npm run build
 ```
 
 The build produces a static export in `out/`, ready for a static host such as Cloudflare Pages.
+
+## Cloudflare Workers deployment
+
+The repository includes a Wrangler configuration for static assets.
+
+```bash
+npm run build
+npm run preview
+npm run deploy
+```
