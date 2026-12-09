@@ -108,7 +108,7 @@ export default function SoftwarePage() {
               <p className="mt-2 text-sm text-[var(--muted)]">Start a conversation about your next software project.</p>
             </div>
             <a
-              href="mailto:hello@netizen.services"
+              href="mailto:contact@netizen.services"
               className="inline-flex h-11 shrink-0 items-center rounded-lg bg-[var(--lime)] px-5 text-sm font-semibold text-[#151811] transition hover:bg-[#e1ffa9]"
             >
               Get in touch

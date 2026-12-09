@@ -6,7 +6,7 @@ export default function Home() {
   return (
     <div className="material-shell">
       <Header />
-      <main className="mx-auto flex min-h-[calc(100vh-73px)] max-w-6xl items-center px-6 py-16 sm:px-10">
+      <main className="mx-auto flex min-h-[calc(100vh-131px)] max-w-6xl items-center px-6 py-8 sm:px-10">
         <div className="grid w-full items-center gap-14 lg:grid-cols-[1.15fr_0.85fr]">
           <section>
             <div className="mb-7 inline-flex items-center gap-2 rounded-full border border-[#2e332b] bg-[#171a16] px-3 py-1.5 text-xs font-medium text-[var(--lime-soft)]">
