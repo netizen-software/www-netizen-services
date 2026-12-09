@@ -116,9 +116,8 @@ export default function SoftwarePage() {
           </div>
         </section>
       </main>
-      <footer className="mx-auto flex max-w-6xl items-center justify-between border-t border-[var(--line)] px-6 py-6 text-xs text-[#747c6e] sm:px-10">
-        <span>Netizen Software</span>
-        <span>© 2026</span>
+      <footer className="mx-auto flex max-w-6xl justify-center border-t border-[var(--line)] px-6 py-6 text-xs text-[#747c6e] sm:px-10">
+        <span>Netizen Software © 2026</span>
       </footer>
     </div>
   );
